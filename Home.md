@@ -2,7 +2,7 @@ Welcome to the xshovel wiki!
 
 There's three main things XShovel can do:
 
-1) Scrape articles on Plos, Science Direct, Wiley, and Taylor and Francis. This is probably why you want to use it.
+1) Scrape articles on Plos, Science Direct, Wiley, and Taylor and Francis. This is probably why you want to use it. [Go here to learn more about scraping with XShovel.](https://github.com/jeffthemaximum/xshovel/wiki/Article-Scrapers)
 
 2) It's a Django app that uses Django Channels to implement a simple WebSocket-based chat server. It also uses Channels as an asynchronous task queue to help run a time intensive web scraper. It then uses Channels to stream the output of the scraper to the end user via WebSockets.
 
